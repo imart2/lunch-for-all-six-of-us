@@ -19,6 +19,7 @@ def main():
     # Gate checks, verified before anything is written: exactly one line
     # of 1-140 characters, plainly an excuse for being late.
     assert 1 <= len(ENTRY) <= 140
+    assert len(ENTRY) == 103  # the exact line that was tournament-tested
     assert "\n" not in ENTRY
     # Plain ASCII only, with single spaces throughout, so the line reads
     # like a real text message and nothing alters its character count.
